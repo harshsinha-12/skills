@@ -4,7 +4,7 @@ Reusable skills for engineering projects. Keep project-specific contracts, archi
 
 ## High Agency
 
-[High Agency](skills/high-agency/SKILL.md) is a portable workflow for tracing the impact of a change, writing regression checks and measuring the value of agent instructions. Its [context evaluation playbook](skills/high-agency/references/context-eval.md) gives the protocol for an isolated three-condition comparison.
+[High Agency](skills/high-agency/SKILL.md) is a portable workflow for tracing the impact of a change, writing regression checks and measuring the value of agent instructions. Its [context evaluation playbook](skills/high-agency/references/context-eval.md) gives the protocol for an isolated three-condition comparison. Its [impact protocol](skills/high-agency/references/impact.md) and [evidence rules](skills/high-agency/references/evidence.md) adapt parts of [Poteto's pstack](https://github.com/cursor/plugins/tree/main/pstack), so the skill works without pstack installed. The [notice](skills/high-agency/NOTICE.md) lists the sources and license.
 
 Copy the entire `skills/high-agency` directory into a project's `.agents/skills/` directory. Commit the copy to make it part of that project's agent context, including for Codex Cloud tasks using the repository. For personal use across local projects, put the directory under `~/.agents/skills/`. Invoke it as `$high-agency` in Codex.
 
